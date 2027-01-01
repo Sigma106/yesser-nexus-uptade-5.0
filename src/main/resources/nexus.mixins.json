@@ -1,0 +1,2 @@
+{ "required": true, "package": "nexus.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["ZoomMixin", "EntityEspMixin"], "injectors": { "defaultRequire": 1 } }
